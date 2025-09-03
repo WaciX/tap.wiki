@@ -1,6 +1,6 @@
 # What is it
 
-An internal productivity tool to automatically generate and execute ephemeral testing scenarios based on GitHub PR change, assisted by AI.
+A productivity tool to automatically generate and execute ephemeral testing scenarios based on GitHub PR change, assisted by AI.
 
 # Goals
 
