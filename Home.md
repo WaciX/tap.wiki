@@ -19,11 +19,6 @@ Improve QA’s teams productivity
 - by providing consistency between known test scenarios in QA and Dev’s testing notes.
 - by eliminating most of the manual testing during the testing phases
 
-## Other considerations
-
-- Test scenarios knowledge base - once generated testing notes could be persisted and reused later and mapped to existing test scenarios in QA platform. (like a web portal accessible to everyone in product, that the tool could use too)
-- Virtual environment setup - Setting up the environment and data to test something often takes a lot of time, especially for Developers time (since in practise QAs mostly use ready to use environments). The tool could help out with some basics, like populating with mock data necessary to perform a task or downloading the browser extension, cli or desktop build from PR and installing it before starting testing.
-
 # Problem statements
 
 That this project solves partially or completely:
