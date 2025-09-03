@@ -57,7 +57,7 @@ A CLI tool (tap) that leverages Anthropic Claude AI to:
 
 # How it works
 
-## `test-pr --generate-only`
+## `tap test-pr --generate-only`
 Generate accurate test scenarios for a PR:
 1. Pulls relevant context from GitHub PR
 2. Pulls relevant context from Jira ticket, linked in GitHub PR
@@ -67,7 +67,7 @@ Generate accurate test scenarios for a PR:
 6. Writes the test scenarios and context into files(s) in the output directory (Defaults to `test-pr-{PR-number}-{commit-sha}`)
 7. (Optional) Claude CLI human assisted review through a shell script `clause-refine.sh` found in output directory
 
-## `execute-scenarios`
+## `tap execute-scenarios`
 Execute test scenarios on the computer - takes over screen, keyboard, mouse
 1. Executes the test scenarios one by one (from the `generated-scenarios.json` found in output directory)
 2. Uses open-interpreter cli with Claude AI help, to takes over screen, keyboard, mouse, screenshot, to be able to execute a test scenario
