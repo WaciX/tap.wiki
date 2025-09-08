@@ -33,9 +33,8 @@ Download latest https://github.com/mzieniukbw/tap/releases
 
 A CLI tool (tap) that leverages Anthropic Claude AI to:
 - Generate the test scenarios, based on knowledge base from Github PR, linked Jira issue, linked Confluence pages and knowledge base from the product (like help documentation)
-  - `tap test-pr --generate-only <url-link-to-PR-number>`
+  - `tap generate-tests <url-link-to-PR-number>`
   - Creates output directory with all context and test scenario
-  - Skip the `--generate-only` arg to execute the test scenarios without human in the loop.
   - (Optional) Human assisted review and correction of the generated tests scenarios with Claude Cli.
     - Opens Claude CLI where tests scenarios can can be refined by prompting: `./<output-dir>/claude-refine.sh`
 - Execute the test scenarios on the current desktop OS. This takes over your computer to execute them.
@@ -48,11 +47,11 @@ A CLI tool (tap) that leverages Anthropic Claude AI to:
 4. (Optional, Recommended) Provide your application setup and/or assertion instructions.
 5. (Optional) Provide Anthropic API key, required for `exeucte-scenarios` command.
 6. (Optional, Recommended) Provide Onyx AI api key to gather more accurate knowledge base on the product.
-7. (Optional) Installs open-interprete, required for `exeucte-scenarios` command.
+7. (Optional) Installs open-interpreter, required for `exeucte-scenarios` command.
 
 # How it works
 
-## `tap test-pr --generate-only`
+## `tap generate-tests`
 Generate accurate test scenarios for a PR:
 1. Pulls relevant context from GitHub PR
 2. Pulls relevant context from Jira ticket, linked in GitHub PR
